@@ -1,0 +1,20 @@
+{
+  "name": "eelprofesor14/php-pgsql-copy-streaming",
+  "description": "Streaming PostgreSQL COPY ingestion utility in PHP with minimal memory footprint.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Santiago Zazo"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "ext-pdo_pgsql": "*"
+  },
+  "autoload": {
+    "classmap": [
+      "src/"
+    ]
+  }
+}
